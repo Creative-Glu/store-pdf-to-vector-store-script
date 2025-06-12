@@ -1,0 +1,6 @@
+llama-index==0.10.17
+pinecone
+pymupdf
+llama-index-vector-stores-pinecone
+llama-index-llms-openai
+llama-index-embeddings-openai
